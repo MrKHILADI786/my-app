@@ -1,0 +1,65 @@
+:root {
+  color-scheme: light dark;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 1.25rem;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+h1 {
+  font-size: 1.1rem;
+  margin: 0;
+}
+
+.hint {
+  font-size: 0.8rem;
+  opacity: 0.8;
+  line-height: 1.4;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin-top: 0.4rem;
+}
+
+input {
+  padding: 0.4rem 0.5rem;
+  font-size: 0.9rem;
+  border-radius: 6px;
+  border: 1px solid #8884;
+}
+
+.actions {
+  margin-top: 0.6rem;
+}
+
+button {
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  border: none;
+  background: #5b5bd6;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.status {
+  font-size: 0.8rem;
+  opacity: 0.8;
+  min-height: 1em;
+}

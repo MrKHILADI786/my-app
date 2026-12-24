@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Tokens Left — Settings</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Tokens Left</h1>
+      <p class="hint">
+        Shows today's Anthropic API usage &amp; spend in the tray. Requires an
+        <strong>Admin API key</strong> (starts with <code>sk-ant-admin...</code>),
+        created in the
+        <a href="https://console.anthropic.com/settings/admin-keys" target="_blank" rel="noopener">
+          Console → Settings → Admin API keys</a
+        >. A regular API key will not work.
+      </p>
+
+      <form id="settings-form">
+        <label for="api-key">Admin API key</label>
+        <input id="api-key" type="password" placeholder="sk-ant-admin-..." autocomplete="off" />
+
+        <label for="budget">Daily budget alert (USD, optional)</label>
+        <input id="budget" type="number" min="0" step="0.01" placeholder="e.g. 10.00" />
+
+        <label for="refresh">Refresh interval (seconds)</label>
+        <input id="refresh" type="number" min="30" step="30" value="300" />
+
+        <div class="actions">
+          <button type="submit">Save &amp; refresh</button>
+        </div>
+        <p id="status" class="status"></p>
+      </form>
+    </main>
+    <script type="module" src="main.js"></script>
+  </body>
+</html>
